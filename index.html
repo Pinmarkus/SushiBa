@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SushiBa – Ștefan Vodă</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════ NAV ══════════ -->
+<nav id="navbar">
+  <a class="nav-logo" href="#" onclick="showPage('home');return false;">Sushi<span>Ba</span></a>
+  <div class="nav-links" id="navLinks">
+    <a class="nav-link" href="#menu" onclick="closeMenu()">Meniu</a>
+    <a class="nav-link" href="#despre" onclick="closeMenu()">Despre noi</a>
+    <a class="nav-link" href="#contact" onclick="closeMenu()">Contact</a>
+    <button class="nav-cta" onclick="showPage('login');closeMenu()">Admin</button>
+  </div>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══════════ HOME PAGE ══════════ -->
+<div id="page-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-kanji">寿司</div>
+    <div class="hero-img-wrap">
+      <img id="heroImg" class="hero-img"
+        src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=1400&q=80"
+        alt="Sushi" />
+      <div class="hero-img-overlay"></div>
+    </div>
+    <div class="hero-content" id="heroContent">
+      <div class="hero-eyebrow">
+        <div class="eyebrow-line"></div>
+        <span class="eyebrow-text">Artă japoneză autentică</span>
+      </div>
+      <h1 class="hero-title">
+        Sushi<br>
+        <span class="gold">de excepție</span>
+      </h1>
+      <div class="hero-location">
+        <div class="loc-dot"></div>
+        <span class="loc-text">Ștefan Vodă, Moldova</span>
+      </div>
+      <p class="hero-sub">
+        Unde tradiția japoneză întâlnește pasiunea pentru ingrediente proaspete.
+        Fiecare rol — o poveste.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary"
+          onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+          Vezi Meniul
+        </button>
+        <button class="btn-outline"
+          onclick="document.getElementById('despre').scrollIntoView({behavior:'smooth'})">
+          Despre noi
+        </button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-label">Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="section-header">
+      <span class="eyebrow-sm">Selecția noastră</span>
+      <h2 class="section-title">Meniul SushiBa</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="products-grid" id="productsGrid"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="despre">
+    <div class="about-inner">
+      <div class="img-stack">
+        <img class="img-main"
+          src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepWkobYa5-XGfsO0d9ULyeIVoIhxTTHlCa8i9n3UIC1HMDnAyTmyyUTmIyKbYo0PNgDY4bpRhqmZrdeEIp188A1ACTW3HThqpjvMgjzgAJeCu1e1d3erppC2Dauw8kI1KwEqT0LXgIptWE=s680-w680-h510-rw"
+          alt="Chef" />
+        <img class="img-accent"
+          src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq4o-dgz6ItKfb4nVwL2hkplwrit_ovf60QEQQs1kMPGHaB3CArM79x5z1tdKRD0C-f-xTJeqEcbFduaegfdVtAjYia8hvBhUUDAzJrUSGHc1sNn94I8pTDBRzwZJQ9mQiGb31KzoWU8elk=s680-w680-h510-rw"
+          alt="Ingrediente" />
+        <div class="img-badge">
+          <span class="badge-num">100%</span>
+          <span class="badge-txt">Fresh</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="eyebrow-sm" style="text-align:left">Povestea noastră</span>
+        <h2 class="about-title">Pasiune pentru arta japoneză</h2>
+        <p class="about-body">
+          SushiBa s-a născut din dragostea pentru gastronomia japoneză și dorința de a aduce
+          autenticul gust al sushiului direct în inima Ștefanului Vodă. Folosim doar ingrediente
+          proaspete, selecționate cu grijă, pentru a crea preparate care surprind și enchantează.
+        </p>
+        <p class="about-body">
+          Fiecare roll este creat cu dedicație, respectând tehnicile tradiționale japoneze,
+          aducând și o notă de creativitate locală unică.
+        </p>
+        <div class="about-stats">
+          <div><div class="stat-num">50+</div><div class="stat-lbl">Preparate</div></div>
+          <div><div class="stat-num">100%</div><div class="stat-lbl">Ingrediente Fresh</div></div>
+          <div><div class="stat-num">★ 5.0</div><div class="stat-lbl">Rating</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">SushiBa</div>
+        <div class="footer-tagline">Arta japoneză în Moldova</div>
+      </div>
+      <div class="footer-addr">
+        📍 Ștefan Vodă, Moldova<br>
+        📞 +373 XXX XXX<br>
+        🕐 Luni–Duminică: 11:00 – 22:00<br>
+        ✉️ contact@sushiba.md
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 SushiBa. Toate drepturile rezervate.</span>
+      <button class="nav-link" style="font-size:11px" onclick="showPage('login')">Admin Panel</button>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════ LOGIN PAGE ══════════ -->
+<div id="page-login" style="display:none">
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-logo">SushiBa</div>
+      <div class="login-sub">Panou Administrator</div>
+      <div class="login-error" id="loginError">Parolă incorectă. Încearcă din nou.</div>
+      <div class="form-group" style="text-align:left">
+        <label class="form-label">Parolă</label>
+        <input class="form-input" type="password" id="loginPass" placeholder="••••••••"
+          onkeydown="if(event.key==='Enter') doLogin()" />
+      </div>
+      <button class="btn-primary" style="width:100%;margin-top:4px" onclick="doLogin()">
+        Intră în Panou
+      </button>
+      <button class="btn-outline" style="width:100%;margin-top:12px" onclick="showPage('home')">
+        ← Înapoi la site
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ ADMIN PAGE ══════════ -->
+<div id="page-admin" style="display:none">
+  <div class="admin-page">
+    <div class="admin-inner">
+      <div class="admin-hdr">
+        <div>
+          <div class="admin-title">Panou <span>Admin</span></div>
+          <div class="admin-count" id="adminCount">0 produse în meniu</div>
+        </div>
+        <div class="admin-hdr-actions">
+          <button class="btn-add" onclick="openAddForm()">+ Adaugă Produs</button>
+          <button class="btn-logout" onclick="doLogout()">Deconectare</button>
+        </div>
+      </div>
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Imagine</th>
+            <th>Produs</th>
+            <th>Tag</th>
+            <th>Preț</th>
+            <th>Acțiuni</th>
+          </tr>
+        </thead>
+        <tbody id="adminTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ PRODUCT DETAIL MODAL ══════════ -->
+<div class="overlay" id="productModal" style="display:none" onclick="closeProductModal(event)">
+  <div class="modal product-modal" onclick="event.stopPropagation()">
+    <div class="product-modal-inner" id="productModalInner"></div>
+  </div>
+</div>
+
+<!-- ══════════ FORM MODAL ══════════ -->
+<div class="overlay" id="formModal" style="display:none">
+  <div class="modal form-modal">
+    <div class="modal-hdr">
+      <h3 class="modal-title" id="formModalTitle">Adaugă Produs Nou</h3>
+      <button class="modal-close" onclick="closeFormModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label">Titlu *</label>
+        <input class="form-input" id="fTitle" placeholder="ex: Dragon Roll" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Descriere</label>
+        <textarea class="form-textarea" id="fDesc" placeholder="O scurtă descriere..." rows="3"></textarea>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Ingrediente</label>
+        <textarea class="form-textarea" id="fIngr" placeholder="Ingredientele produsului..." rows="2"></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group" style="margin:0">
+          <label class="form-label">Preț (lei) *</label>
+          <input class="form-input" id="fPrice" type="number" placeholder="89" />
+        </div>
+        <div class="form-group" style="margin:0">
+          <label class="form-label">Tag</label>
+          <input class="form-input" id="fTag" placeholder="Bestseller" />
+        </div>
+      </div>
+      <div class="form-group" style="margin-top:18px">
+        <label class="form-label">URL Imagine</label>
+        <input class="form-input" id="fImg" placeholder="https://..." oninput="previewImg()" />
+      </div>
+      <div class="img-preview" id="imgPreview">
+        <img id="imgPreviewEl" src="" alt="preview" />
+      </div>
+      <div class="form-actions">
+        <button class="btn-cancel" onclick="closeFormModal()">Anulează</button>
+        <button class="btn-save" onclick="saveProduct()">Salvează</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ DELETE CONFIRM MODAL ══════════ -->
+<div class="overlay" id="deleteModal" style="display:none">
+  <div class="modal del-modal">
+    <div class="del-icon">⚠️</div>
+    <div class="del-title">Confirmare ștergere</div>
+    <div class="del-sub">
+      Ești sigur că vrei să ștergi acest produs?<br>Acțiunea nu poate fi anulată.
+    </div>
+    <div class="del-actions">
+      <button class="btn-cancel" onclick="closeDeleteModal()">Anulează</button>
+      <button class="btn-delete" onclick="confirmDelete()">Șterge</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════ NOTIFICATION ══════════ -->
+<div id="notification"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
